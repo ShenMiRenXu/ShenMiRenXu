@@ -16,6 +16,7 @@
 <p align="center">
   <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=white">
   <img alt="Windows 11" src="https://raw.githubusercontent.com/ShenMiRenXu/ShenMiRenXu/main/assets/windows-11.svg">
+  <img alt="Material Design 3" src="https://img.shields.io/badge/Material%20Design%203-6750A4?style=flat-square&amp;logo=materialdesign&amp;logoColor=white">
 </p>
 
 <p align="center">使用的AI工具</p>
