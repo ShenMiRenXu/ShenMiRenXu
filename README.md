@@ -11,4 +11,11 @@
   <img alt="Gamer" src="https://img.shields.io/badge/%F0%9F%8E%AE%20Gamer-5865F2?style=flat-square">
 </p>
 
+<p align="center">目前使用设备</p>
+
+<p align="center">
+  <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=white">
+  <img alt="Windows 11" src="https://img.shields.io/badge/Windows%2011-0078D4?style=flat-square">
+</p>
+
 <p align="center"><code>I will better and better!</code></p>
