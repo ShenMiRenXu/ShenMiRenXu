@@ -15,7 +15,7 @@
 
 <p align="center">
   <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=white">
-  <img alt="Windows 11" src="https://img.shields.io/badge/Windows%2011-0078D4?style=flat-square">
+  <img alt="Windows 11" src="https://raw.githubusercontent.com/ShenMiRenXu/ShenMiRenXu/main/assets/windows-11.svg">
 </p>
 
 <p align="center"><code>I will better and better!</code></p>
